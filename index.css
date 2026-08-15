@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes scanline { 0% { top: -4%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { top: 104%; opacity: 0; } }
+@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+.scan-beam { position: absolute; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, #5FB1A0, transparent); animation: scanline 0.65s ease-in-out; }
+.cursor-blink { animation: blink 1s step-start infinite; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #2A313C; border-radius: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+textarea:focus { outline: none; }
+body { margin: 0; font-family: 'Inter', sans-serif; }

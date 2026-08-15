@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# ML artifacts
+*.joblib
+last_training_metrics.json
+
+# OS
+.DS_Store
